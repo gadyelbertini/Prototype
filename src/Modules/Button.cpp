@@ -27,6 +27,8 @@ sf::FloatRect Button::getBounds() const {
 }
 
 bool Button::onClick(sf::RenderWindow& window) {
+    sprite->setTexture(textures[2]);
+    Sleep(300);
     sf::Vector2f mouseWorld = window.mapPixelToCoords(sf::Mouse::getPosition(window));
     return getBounds().contains(mouseWorld) && sf::Mouse::isButtonPressed(sf::Mouse::Button::Left);
 }

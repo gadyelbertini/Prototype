@@ -2,13 +2,13 @@
 <Project>
   <ProjectOutputs>
     <ProjectOutput>
-      <FullPath>C:\Users\gadye\Documents\projetos\C++\game\Pong\build\x64\Release\ZERO_CHECK</FullPath>
+      <FullPath>C:\Users\gadye\Documents\projetos\C++\game\Prototipo\build\x64\Release\ZERO_CHECK</FullPath>
     </ProjectOutput>
     <ProjectOutput>
-      <FullPath>C:\Users\gadye\Documents\projetos\C++\game\Pong\build\Release\Pong.exe</FullPath>
+      <FullPath>C:\Users\gadye\Documents\projetos\C++\game\Prototipo\build\Release\Prototipo.exe</FullPath>
     </ProjectOutput>
     <ProjectOutput>
-      <FullPath>C:\Users\gadye\Documents\projetos\C++\game\Pong\build\x64\Release\ALL_BUILD</FullPath>
+      <FullPath>C:\Users\gadye\Documents\projetos\C++\game\Prototipo\build\x64\Release\ALL_BUILD</FullPath>
     </ProjectOutput>
   </ProjectOutputs>
   <ContentFiles />

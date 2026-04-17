@@ -2,6 +2,7 @@
 #include "Scene/Menu.hpp"
 #include "Modules/Button.hpp"
 
+
 Menu::Menu(sf::RenderWindow& window) {
     playButton = std::make_unique<Button>("./assets/png/Button/Button_", "Play");
     exitButton = std::make_unique<Button>("./assets/png/Button/Button_", "Exit");
@@ -23,10 +24,12 @@ void Menu::handleInput(sf::RenderWindow& window, GameState& state, std::function
         sf::Vector2f mouseWorld = window.mapPixelToCoords(sf::Mouse::getPosition(window));
 
         if (playButton->getBounds().contains(mouseWorld)) {
+            playButton->onClick(window);
             func();
             state = GameState::Playing;
         }
         if (exitButton->getBounds().contains(mouseWorld)) {
+            exitButton->onClick(window);
             window.close();
         }
     }

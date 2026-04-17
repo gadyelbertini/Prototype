@@ -1,6 +1,6 @@
-^C:\USERS\GADYE\DOCUMENTS\PROJETOS\C++\GAME\PONG\CMAKELISTS.TXT
+^C:\USERS\GADYE\DOCUMENTS\PROJETOS\C++\GAME\PROTOTIPO\CMAKELISTS.TXT
 setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/gadye/Documents/projetos/C++/game/Pong -BC:/Users/gadye/Documents/projetos/C++/game/Pong/build --check-stamp-file C:/Users/gadye/Documents/projetos/C++/game/Pong/build/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/gadye/Documents/projetos/C++/game/Prototipo -BC:/Users/gadye/Documents/projetos/C++/game/Prototipo/build --check-stamp-file C:/Users/gadye/Documents/projetos/C++/game/Prototipo/build/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
